@@ -1,0 +1,9 @@
+{
+  "method": "ck_plug_knowledge_control",
+  "dataset": "mquake",
+  "alpha": 1.0,
+  "ConR": 1.8,
+  "ParR": 26.2,
+  "MR": 93.6,
+  "n_samples": 3000
+}

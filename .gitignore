@@ -1,0 +1,41 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+
+# Scripts not needed
+download_kilt.py
+download_wiki_corpus.py
+process_wikipedia.py
+prepare_kilt_for_retrieval.py
+efficient_retrieval.py
+fast_retrieval.py
+parallel_retrieval.py
+retrieval_with_dpr.py
+simple_retrieval.py
+split_corpus.py
+create_dummy_rag_data.py
+merge_retrieval_results.py
+retrieval/
+utils/
+
+# Slurm & temp
+*.out
+*.err
+bash.txt
+slurm*
+tasks*.txt
+.result/
+logs/
+
+# OS
+.DS_Store
+EOF

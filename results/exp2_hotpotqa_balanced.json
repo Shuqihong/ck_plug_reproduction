@@ -1,0 +1,14 @@
+{
+  "dataset": "hotpotqa",
+  "method": "balanced",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "accuracy": 37.1,
+  "n_samples": 5600,
+  "settings": {
+    "temperature": 1.0,
+    "top_k": 100,
+    "top_p": 1.0,
+    "max_new_tokens": 64,
+    "num_passages": 10
+  }
+}

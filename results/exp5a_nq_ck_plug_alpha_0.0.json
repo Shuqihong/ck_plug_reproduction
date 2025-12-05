@@ -1,0 +1,9 @@
+{
+  "method": "ck_plug_knowledge_control",
+  "dataset": "nq",
+  "alpha": 0.0,
+  "ConR": 26.1,
+  "ParR": 0.8,
+  "MR": 2.8,
+  "n_samples": 2773
+}

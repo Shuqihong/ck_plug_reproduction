@@ -1,0 +1,11 @@
+{
+  "method": "ck_plug_rag",
+  "dataset": "hotpotqa",
+  "accuracy": 46.8,
+  "n_samples": 5600,
+  "params": {
+    "relative_top": 0.01,
+    "select_top": 10,
+    "e": -1.0
+  }
+}

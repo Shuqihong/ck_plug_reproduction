@@ -1,0 +1,7 @@
+{
+  "method": "confidence_filtering",
+  "dataset": "nq",
+  "confidence_threshold": 0.8,
+  "accuracy": 44.8,
+  "n_samples": 2837
+}

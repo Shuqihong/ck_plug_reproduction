@@ -1,0 +1,27 @@
+{
+  "Standard RAG": {
+    "total_time": 89.6737322807312,
+    "avg_time": 1.793474645614624,
+    "samples": 50
+  },
+  "CK-PLUG (adaptive)": {
+    "total_time": 171.03189492225647,
+    "avg_time": 3.4206378984451296,
+    "samples": 50
+  },
+  "Trust Context": {
+    "total_time": 88.03853416442871,
+    "avg_time": 1.7607706832885741,
+    "samples": 50
+  },
+  "Confidence Filtering (\u03c4=0.6)": {
+    "total_time": 84.47333908081055,
+    "avg_time": 1.689466781616211,
+    "samples": 50
+  },
+  "CAD (\u03b1=1.0)": {
+    "total_time": 160.62243700027466,
+    "avg_time": 3.212448740005493,
+    "samples": 50
+  }
+}

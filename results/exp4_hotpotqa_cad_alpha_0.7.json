@@ -1,0 +1,7 @@
+{
+  "method": "cad",
+  "dataset": "hotpotqa",
+  "alpha": 0.7,
+  "accuracy": 6.5,
+  "n_samples": 5600
+}

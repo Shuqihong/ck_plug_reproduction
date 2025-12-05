@@ -1,0 +1,9 @@
+{
+  "method": "ck_plug_knowledge_control",
+  "dataset": "confiqa",
+  "alpha": 0.0,
+  "ConR": 78.1,
+  "ParR": 42.0,
+  "MR": 35.0,
+  "n_samples": 6000
+}

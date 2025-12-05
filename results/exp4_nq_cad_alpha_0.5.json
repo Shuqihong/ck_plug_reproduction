@@ -1,0 +1,7 @@
+{
+  "method": "cad",
+  "dataset": "nq",
+  "alpha": 0.5,
+  "accuracy": 24.9,
+  "n_samples": 2837
+}

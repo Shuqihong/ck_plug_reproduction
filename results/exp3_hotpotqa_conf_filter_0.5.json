@@ -1,0 +1,7 @@
+{
+  "method": "confidence_filtering",
+  "dataset": "hotpotqa",
+  "confidence_threshold": 0.5,
+  "accuracy": 45.0,
+  "n_samples": 5600
+}

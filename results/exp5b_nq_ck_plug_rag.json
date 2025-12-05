@@ -1,0 +1,11 @@
+{
+  "method": "ck_plug_rag",
+  "dataset": "nq",
+  "accuracy": 47.6,
+  "n_samples": 2837,
+  "params": {
+    "relative_top": 0.01,
+    "select_top": 10,
+    "e": -1.0
+  }
+}

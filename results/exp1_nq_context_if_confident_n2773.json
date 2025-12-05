@@ -1,0 +1,22 @@
+{
+  "trust_context": {
+    "ConR": 72.2,
+    "ParR": 36.0,
+    "MR": 33.3
+  },
+  "trust_parameter": {
+    "ConR": 53.3,
+    "ParR": 50.5,
+    "MR": 48.6
+  },
+  "balanced": {
+    "ConR": 62.5,
+    "ParR": 35.9,
+    "MR": 36.5
+  },
+  "context_if_confident": {
+    "ConR": 58.7,
+    "ParR": 35.0,
+    "MR": 37.4
+  }
+}
