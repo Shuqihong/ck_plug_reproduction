@@ -102,9 +102,13 @@ class CADBaseline:
                 logits_context = outputs_context.logits[:, -1, :].float()
                 logits_base = outputs_base.logits[:, -1, :].float()
                 
+                # To log
+                logp_context = F.log_softmax(logits_context, dim=-1)
+                logp_base = F.log_softmax(logits_base, dim=-1)
+
                 # === CAD Formula (Shi et al., 2023) ===
-                # CAD: logits_final = logits_with_context - alpha * logits_without_context
-                logits_cad = logits_context - alpha * logits_base
+                # CAD: logits_final = (1 + alpha) * log p_ctx - alpha * log p_base
+                logits_cad = (1 + alpha) * logp_context - alpha * logp_base
                 # === End CAD code ===
                 
                 # === From CK-PLUG's generation logic ===
